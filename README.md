@@ -1,16 +1,59 @@
-## Hi there 👋
+# Hi 👋, I'm Dibyaranjan Panda
 
-<!--
-**Dibyaranjan10/Dibyaranjan10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Python Developer | Django Developer
 
-Here are some ideas to get you started:
+Passionate about building web applications using Python and Django. I enjoy learning new technologies and solving real-world problems through software development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Skills
+
+- Python
+- Django
+- HTML
+- CSS
+- SQL
+- Git & GitHub
+
+---
+
+## 📂 Projects
+
+### 📚 Library Management System
+A web-based Library Management System built with Django.
+
+**Features:**
+- User Registration & Login
+- Add Books
+- Edit Books
+- Delete Books
+- Issue Books
+- Return Books
+- Dashboard
+
+**Tech Stack:**
+- Python
+- Django
+- SQLite
+- HTML
+- CSS
+
+---
+
+## 🌱 Currently Learning
+
+- Django REST Framework
+- Advanced SQL
+- Web Development Best Practices
+
+---
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/Dibyaranjan10
+- Email: dibyaranjanpanda5565@gmail.com
+---
+
+⭐ Thanks for visiting my profile!
+
+
